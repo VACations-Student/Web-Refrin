@@ -208,8 +208,8 @@ window.LANG_ES = {
     "ad_slide_3": "ANTES Y DESPUÉS 3",
     "ad_slide_3_desc": "ANTES Y DESPUÉS DE INSTALAR PLACAS O PANELES PRFV EN LAS PAREDES",
 
-    "footer_address": "Talcahuano 768 9° Piso (C1013) | Buenos Aires, Argentina",
-    "footer_phone": "(+54-11) 4374-8669",
+    "footer_address": "Vicente Lopez 601 | La Lucila, Buenos Aires, Argentina",
+    "footer_phone": "(+54-11) 6199 1001 / (+54-11) 6199 1002",
     "footer_contact_title": "CONTÁCTENOS",
     "cta_quot": "Pedir Cotización →",
     "cta_whatsapp": "Mensaje por WhatsApp",
