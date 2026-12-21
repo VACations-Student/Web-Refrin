@@ -194,7 +194,7 @@ window.LANG_EN = {
     "p2_img_alt": "Lamilux flyer",
     "p3_img_alt": "FRP ceiling flyer",
 
-    "footer_address": "Vicente Lopez 601 | La Lucila, Buenos Aires, Argentina",
+    "footer_address": "Talcahuano 768 9th Floor (C1013) | Buenos Aires, Argentina",
     "footer_phone": "(+54-11) 6199 1001 / (+54-11) 6199 1002",
     "cta_email": "info@refrin.com.ar",
 
